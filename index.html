@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>पंडित मुरलीधर जी नागर - ज्योतिषी एवं पूजा विशेषज्ञ</title>
+    <title>पंडित मुरलीधर जी नागर - ज्योतिषी एवं पूजा विशेषज्ञ | गुरुकृपा ज्योतिष</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,6 +30,9 @@
             --light-green: #DCFCE7;
             --light-pink: #FCE7F3;
             --light-purple: #F3E8FF;
+            --success: #10B981;
+            --warning: #F59E0B;
+            --danger: #EF4444;
         }
         
         body {
@@ -694,6 +697,7 @@
             min-width: 150px;
             transition: all 0.3s;
             border: 2px solid transparent;
+            cursor: pointer;
         }
         
         .payment-option:hover {
@@ -813,7 +817,7 @@
             border-radius: 10px;
         }
         
-        /* WhatsApp Integration */
+        /* WhatsApp Integration - New Design */
         .whatsapp-section {
             background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
             color: white;
@@ -831,19 +835,28 @@
             color: white;
         }
         
-        /* Free Consultation */
-        .consultation-section {
+        .whatsapp-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        
+        /* Video Call Section - New Design */
+        .video-call-section {
             background: linear-gradient(135deg, var(--light-blue) 0%, #E0F7FF 100%);
         }
         
-        .consultation-options {
+        .video-call-options {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 30px;
             margin-top: 40px;
         }
         
-        .consultation-card {
+        .video-card {
             background: var(--safed);
             border-radius: 15px;
             padding: 40px;
@@ -853,7 +866,7 @@
             border: 3px solid var(--kesari);
         }
         
-        .consultation-card:hover {
+        .video-card:hover {
             transform: translateY(-10px);
         }
         
@@ -998,63 +1011,12 @@
             font-size: 1rem;
         }
         
-        /* Responsive Styles */
-        @media (max-width: 992px) {
-            .hero-content, .about-content, .booking-container, .contact-container {
-                flex-direction: column;
-            }
-            
-            .hero-title {
-                font-size: 2.8rem;
-            }
-            
-            .hero {
-                padding: 150px 0 80px;
-            }
-            
-            .footer-content {
-                flex-direction: column;
-                gap: 40px;
-            }
-            
-            .footer-links {
-                flex-direction: column;
-                gap: 30px;
-            }
-            
-            nav ul {
-                gap: 15px;
-            }
-        }
-        
-        @media (max-width: 768px) {
-            nav ul {
-                display: none;
-            }
-            
-            .mobile-menu-btn {
-                display: block;
-            }
-            
-            .hero-title {
-                font-size: 2.4rem;
-            }
-            
-            .section-title {
-                font-size: 2.2rem;
-            }
-            
-            .about-stats {
-                grid-template-columns: 1fr;
-            }
-            
-            .kundali-form {
-                grid-template-columns: 1fr;
-            }
-            
-            .today-panchang {
-                grid-template-columns: 1fr;
-            }
+        /* WhatsApp Message Section - New */
+        .whatsapp-message-section {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
         }
         
         /* Modal for Booking Confirmation */
@@ -1076,7 +1038,7 @@
             padding: 40px;
             border-radius: 15px;
             max-width: 500px;
-            width: 90%;
+            width: 70%;
             text-align: center;
             border: 5px solid var(--hara);
             position: relative;
@@ -1208,6 +1170,65 @@
             font-size: 1.2rem;
             color: var(--accent);
         }
+        
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .hero-content, .about-content, .booking-container, .contact-container {
+                flex-direction: column;
+            }
+            
+            .hero-title {
+                font-size: 2.8rem;
+            }
+            
+            .hero {
+                padding: 150px 0 80px;
+            }
+            
+            .footer-content {
+                flex-direction: column;
+                gap: 40px;
+            }
+            
+            .footer-links {
+                flex-direction: column;
+                gap: 30px;
+            }
+            
+            nav ul {
+                gap: 15px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero-title {
+                font-size: 2.4rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .about-stats {
+                grid-template-columns: 1fr;
+            }
+            
+            .kundali-form {
+                grid-template-columns: 1fr;
+            }
+            
+            .today-panchang {
+                grid-template-columns: 1fr;
+            }
+        }
     </style>
 </head>
 <body>
@@ -1216,7 +1237,7 @@
         <div class="container header-container">
             <div class="logo">
                 <div class="logo-icon">ॐ</div>
-                <div class="logo-text">पंडित मुरलीधर जी नागर</div>
+                <div class="logo-text">गुरुकृपा ज्योतिष</div>
             </div>
             
             <button class="mobile-menu-btn" id="mobileMenuBtn">
@@ -1231,6 +1252,8 @@
                     <li><a href="#pujas">पूजाएं</a></li>
                     <li><a href="#features">नई सुविधाएं</a></li>
                     <li><a href="#booking">बुकिंग</a></li>
+                    <li><a href="#video-call">वीडियो कॉल</a></li>
+                    <li><a href="#whatsapp-message">संदेश भेजें</a></li>
                     <li><a href="#contact">संपर्क</a></li>
                     
                     <!-- Language Switcher -->
@@ -1494,15 +1517,15 @@
                     <button class="cta-button" onclick="showPanchang()" data-hi="पंचांग देखें" data-en="View Panchang">पंचांग देखें</button>
                 </div>
                 
-                <!-- Feature 4: Free Consultation -->
+                <!-- Feature 4: Video Call Consultation -->
                 <div class="feature-card">
-                    <div class="feature-badge" data-hi="मुफ्त" data-en="FREE">मुफ्त</div>
+                    <div class="feature-badge" data-hi="नया" data-en="NEW">नया</div>
                     <div class="feature-icon">
                         <i class="fas fa-video"></i>
                     </div>
-                    <h3 class="feature-title" data-hi="मुफ्त परामर्श" data-en="Free Consultation">मुफ्त परामर्श</h3>
-                    <p class="feature-description" data-hi="वीडियो कॉल के माध्यम से प्रारंभिक परामर्श निःशुल्क। अपनी समस्या का समाधान पाएं।" data-en="Initial consultation free via video call. Get solutions to your problems.">वीडियो कॉल के माध्यम से प्रारंभिक परामर्श निःशुल्क। अपनी समस्या का समाधान पाएं।</p>
-                    <button class="cta-button" onclick="bookFreeConsultation()" data-hi="परामर्श बुक करें" data-en="Book Consultation">परामर्श बुक करें</button>
+                    <h3 class="feature-title" data-hi="वीडियो कॉल परामर्श" data-en="Video Call Consultation">वीडियो कॉल परामर्श</h3>
+                    <p class="feature-description" data-hi="अब वीडियो कॉल पर सीधा परामर्श लें। 15, 30 या 60 मिनट के सत्र बुक करें।" data-en="Now get direct consultation on video call. Book 15, 30 or 60 minute sessions.">अब वीडियो कॉल पर सीधा परामर्श लें। 15, 30 या 60 मिनट के सत्र बुक करें।</p>
+                    <button class="cta-button" onclick="showVideoCallOptions()" data-hi="कॉल बुक करें" data-en="Book Call">कॉल बुक करें</button>
                 </div>
             </div>
         </div>
@@ -1548,12 +1571,12 @@
                     <div class="qr-code">
                         <div style="text-align: center;">
                             <div style="font-size: 60px; color: var(--neela); margin-bottom: 10px;">
-                                <i class="fas fa-qrcode"></i>
+                                 <img src="qr.jpg" alt="Payment QR Code" style="width: 100%; height: 100%; object-fit: contain;">
                             </div>
                             <p style="font-size: 0.9rem;" data-hi="स्कैन कर भुगतान करें" data-en="Scan to Pay">स्कैन कर भुगतान करें</p>
                         </div>
                     </div>
-                    <p style="font-weight: 600; color: var(--neela);">UPI ID: panditji-astrology@upi</p>
+                    <p style="font-weight: 600; color: var(--neela);">UPI ID: 8989839348@naviaxis</p>
                     <button class="cta-button" onclick="copyUPI()" style="margin-top: 15px;">
                         <i class="fas fa-copy"></i> 
                         <span data-hi="UPI ID कॉपी करें" data-en="Copy UPI ID">UPI ID कॉपी करें</span>
@@ -1703,23 +1726,24 @@
                     </div>
                     
                     <div class="form-group">
-                        <label class="form-label" for="phone" data-hi="मोबाइल नंबर *" data-en="Mobile Number *">मोबाइल नंबर *</label>
-                        <input type="tel" class="form-control" id="phone" required data-hi-placeholder="98XXXXXXXX" data-en-placeholder="98XXXXXXXX">
+                        <label class="form-label" for="phone" data-hi="WhatsApp नंबर *" data-en="WhatsApp Number *">WhatsApp नंबर *</label>
+                        <input type="tel" class="form-control" id="phone" required data-hi-placeholder="98XXXXXXXX" data-en-placeholder="98XXXXXXXX" pattern="[0-9]{10}">
+                        <small style="color: var(--accent); display: block; margin-top: 5px;" data-hi="कन्फर्मेशन इसी नंबर पर भेजा जाएगा" data-en="Confirmation will be sent to this number">कन्फर्मेशन इसी नंबर पर भेजा जाएगा</small>
                     </div>
                     
                     <div class="form-group">
                         <label class="form-label" for="puja" data-hi="पूजा का प्रकार चुनें *" data-en="Select Puja Type *">पूजा का प्रकार चुनें *</label>
                         <select class="form-control" id="puja" required>
                             <option value="" data-hi="पूजा चुनें" data-en="Select Puja">पूजा चुनें</option>
-                            <option value="bhagwat" data-hi="भागवत पूजा - ₹ 50,000" data-en="Bhagwat Puja - ₹ 50,000">भागवत पूजा - ₹ 50,000</option>
-                            <option value="mangal" data-hi="मंगल पूजा - ₹ 3,100" data-en="Mangal Puja - ₹ 3,100">मंगल पूजा - ₹ 3,100</option>
-                            <option value="kaal-sarp" data-hi="काल सर्प दोष पूजा - ₹ 3,100" data-en="Kaal Sarp Dosh Puja - ₹ 3,100">काल सर्प दोष पूजा - ₹ 3,100</option>
-                            <option value="both" data-hi="मंगल + काल सर्प दोष पूजा - ₹ 6,000" data-en="Mangal + Kaal Sarp Dosh Puja - ₹ 6,000">मंगल + काल सर्प दोष पूजा - ₹ 6,000</option>
-                            <option value="vastu" data-hi="नूतन गृह वास्तु पूजा - ₹ 5,000/₹15,000" data-en="New House Vastu Puja - ₹ 5,000/₹15,000">नूतन गृह वास्तु पूजा - ₹ 5,000/₹15,000</option>
-                            <option value="marriage" data-hi="विवाह पूजा - ₹ 5,000" data-en="Marriage Puja - ₹ 5,000">विवाह पूजा - ₹ 5,000</option>
-                            <option value="pitra" data-hi="पितृ दोष पूजा - ₹ 3,100" data-en="Pitra Dosh Puja - ₹ 3,100">पितृ दोष पूजा - ₹ 3,100</option>
-                            <option value="naag" data-hi="नाग नारायण बलि - ₹ 11,000" data-en="Naag Narayan Bali - ₹ 11,000">नाग नारायण बलि - ₹ 11,000</option>
-                            <option value="other" data-hi="अन्य पूजा" data-en="Other Puja">अन्य पूजा</option>
+                            <option value="भागवत पूजा - ₹ 50,000" data-hi="भागवत पूजा - ₹ 50,000" data-en="Bhagwat Puja - ₹ 50,000">भागवत पूजा - ₹ 50,000</option>
+                            <option value="मंगल पूजा - ₹ 3,100" data-hi="मंगल पूजा - ₹ 3,100" data-en="Mangal Puja - ₹ 3,100">मंगल पूजा - ₹ 3,100</option>
+                            <option value="काल सर्प दोष पूजा - ₹ 3,100" data-hi="काल सर्प दोष पूजा - ₹ 3,100" data-en="Kaal Sarp Dosh Puja - ₹ 3,100">काल सर्प दोष पूजा - ₹ 3,100</option>
+                            <option value="मंगल + काल सर्प दोष पूजा - ₹ 6,000" data-hi="मंगल + काल सर्प दोष पूजा - ₹ 6,000" data-en="Mangal + Kaal Sarp Dosh Puja - ₹ 6,000">मंगल + काल सर्प दोष पूजा - ₹ 6,000</option>
+                            <option value="नूतन गृह वास्तु पूजा - ₹ 5,000/₹15,000" data-hi="नूतन गृह वास्तु पूजा - ₹ 5,000/₹15,000" data-en="New House Vastu Puja - ₹ 5,000/₹15,000">नूतन गृह वास्तु पूजा - ₹ 5,000/₹15,000</option>
+                            <option value="विवाह पूजा - ₹ 5,000" data-hi="विवाह पूजा - ₹ 5,000" data-en="Marriage Puja - ₹ 5,000">विवाह पूजा - ₹ 5,000</option>
+                            <option value="पितृ दोष पूजा - ₹ 3,100" data-hi="पितृ दोष पूजा - ₹ 3,100" data-en="Pitra Dosh Puja - ₹ 3,100">पितृ दोष पूजा - ₹ 3,100</option>
+                            <option value="नाग नारायण बलि - ₹ 11,000" data-hi="नाग नारायण बलि - ₹ 11,000" data-en="Naag Narayan Bali - ₹ 11,000">नाग नारायण बलि - ₹ 11,000</option>
+                            <option value="अन्य पूजा" data-hi="अन्य पूजा" data-en="Other Puja">अन्य पूजा</option>
                         </select>
                     </div>
                     
@@ -1729,21 +1753,25 @@
                     </div>
                     
                     <div class="form-group">
-                        <label class="form-label" for="message" data-hi="अन्य जानकारी / विशेष अनुरोध" data-en="Additional Information / Special Request">अन्य जानकारी / विशेष अनुरोध</label>
+                        <label class="form-label" for="message" data-hi="विशेष अनुरोध / जानकारी" data-en="Special Request / Information">विशेष अनुरोध / जानकारी</label>
                         <textarea class="form-control" id="message" rows="4" data-hi-placeholder="कोई विशेष अनुरोध या जानकारी यहाँ लिखें" data-en-placeholder="Write any special request or information here"></textarea>
                     </div>
                     
                     <button type="submit" class="cta-button" style="width: 100%;">
                         <i class="fas fa-paper-plane" style="margin-right: 10px;"></i> 
-                        <span data-hi="बुकिंग जमा करें" data-en="Submit Booking">बुकिंग जमा करें</span>
+                        <span data-hi="बुकिंग कन्फर्म करें" data-en="Confirm Booking">बुकिंग कन्फर्म करें</span>
                     </button>
+                    
+                    <div style="margin-top: 20px; text-align: center; color: var(--success); font-weight: 600; display: none;" id="bookingNote">
+                        <span data-hi="कन्फर्मेशन आपके WhatsApp पर भेजा जाएगा!" data-en="Confirmation will be sent to your WhatsApp!">कन्फर्मेशन आपके WhatsApp पर भेजा जाएगा!</span>
+                    </div>
                 </form>
                 
                 <div class="booking-info">
                     <div class="info-box">
                         <h4 class="info-title"><i class="fas fa-info-circle"></i> <span data-hi="बुकिंग प्रक्रिया" data-en="Booking Process">बुकिंग प्रक्रिया</span></h4>
                         <p>1. <span data-hi="फॉर्म भरें और जमा करें" data-en="Fill and submit form">फॉर्म भरें और जमा करें</span></p>
-                        <p>2. <span data-hi="24 घंटे के भीतर आपसे फोन पर संपर्क किया जाएगा" data-en="You will be contacted within 24 hours">24 घंटे के भीतर आपसे फोन पर संपर्क किया जाएगा</span></p>
+                        <p>2. <span data-hi="कन्फर्मेशन WhatsApp पर तुरंत भेजा जाएगा" data-en="Confirmation sent immediately on WhatsApp">कन्फर्मेशन WhatsApp पर तुरंत भेजा जाएगा</span></p>
                         <p>3. <span data-hi="पूजा की पुष्टि और विस्तृत जानकारी दी जाएगी" data-en="Puja confirmation and detailed information will be provided">पूजा की पुष्टि और विस्तृत जानकारी दी जाएगी</span></p>
                         <p>4. <span data-hi="पूजा सामग्री और समय की जानकारी मिलेगी" data-en="Puja material and time information will be provided">पूजा सामग्री और समय की जानकारी मिलेगी</span></p>
                     </div>
@@ -1753,6 +1781,7 @@
                         <p>• <span data-hi="ऑनलाइन बैंक ट्रांसफर" data-en="Online Bank Transfer">ऑनलाइन बैंक ट्रांसफर</span></p>
                         <p>• <span data-hi="UPI (PhonePe, Google Pay, Paytm)" data-en="UPI (PhonePe, Google Pay, Paytm)">UPI (PhonePe, Google Pay, Paytm)</span></p>
                         <p>• <span data-hi="नकद (पूजा स्थल पर)" data-en="Cash (at Puja venue)">नकद (पूजा स्थल पर)</span></p>
+                        <p>• <span data-hi="ऑनलाइन कार्ड भुगतान" data-en="Online Card Payment">ऑनलाइन कार्ड भुगतान</span></p>
                         <p><strong><span data-hi="नोट:" data-en="Note:">नोट:</span></strong> <span data-hi="अग्रिम भुगतान आवश्यक है" data-en="Advance payment required">अग्रिम भुगतान आवश्यक है</span></p>
                     </div>
                     
@@ -1761,66 +1790,128 @@
                         <p><strong><span data-hi="सुबह:" data-en="Morning:">सुबह:</span></strong> <span data-hi="10:00 AM - 1:00 PM" data-en="10:00 AM - 1:00 PM">10:00 AM - 1:00 PM</span></p>
                         <p><strong><span data-hi="शाम:" data-en="Evening:">शाम:</span></strong> <span data-hi="3:00 PM - 6:00 PM" data-en="3:00 PM - 6:00 PM">3:00 PM - 6:00 PM</span></p>
                         <p><strong><span data-hi="अवकाश:" data-en="Holiday:">अवकाश:</span></strong> <span data-hi="रविवार और विशेष अवसरों पर" data-en="Sunday and special occasions">रविवार और विशेष अवसरों पर</span></p>
-                        <p><span data-hi="फोन पर परामर्श के लिए पहले अपॉइंटमेंट लें" data-en="Take appointment first for phone consultation">फोन पर परामर्श के लिए पहले अपॉइंटमेंट लें</span></p>
+                        <p><span data-hi="फोन/वीडियो परामर्श के लिए पहले अपॉइंटमेंट लें" data-en="Take appointment first for phone/video consultation">फोन/वीडियो परामर्श के लिए पहले अपॉइंटमेंट लें</span></p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- WhatsApp Integration Section -->
-    <section class="whatsapp-section">
-        <div class="container whatsapp-container">
-            <div class="whatsapp-icon">
-                <i class="fab fa-whatsapp"></i>
-            </div>
-            <h2 style="color: white; margin-bottom: 20px;" data-hi="व्हाट्सएप पर तुरंत संपर्क करें" data-en="Contact instantly on WhatsApp">व्हाट्सएप पर तुरंत संपर्क करें</h2>
-            <p style="color: white; font-size: 1.2rem; margin-bottom: 30px;" data-hi="सीधे व्हाट्सएप पर संदेश भेजकर अपनी पूजा बुक करें या परामर्श लें" data-en="Book your puja or get consultation by messaging directly on WhatsApp">सीधे व्हाट्सएप पर संदेश भेजकर अपनी पूजा बुक करें या परामर्श लें</p>
-            
-            <div style="display: flex; flex-direction: column; gap: 20px; align-items: center;">
-                <button class="cta-button" onclick="openWhatsApp('booking')" style="background: white; color: #25D366; min-width: 250px;">
-                    <i class="fab fa-whatsapp"></i> 
-                    <span data-hi="पूजा बुकिंग" data-en="Puja Booking">पूजा बुकिंग</span>
-                </button>
-                
-                <button class="cta-button" onclick="openWhatsApp('consultation')" style="background: white; color: #25D366; min-width: 250px;">
-                    <i class="fab fa-whatsapp"></i> 
-                    <span data-hi="मुफ्त परामर्श" data-en="Free Consultation">मुफ्त परामर्श</span>
-                </button>
-                
-                <button class="cta-button" onclick="openWhatsApp('general')" style="background: white; color: #25D366; min-width: 250px;">
-                    <i class="fab fa-whatsapp"></i> 
-                    <span data-hi="सामान्य जानकारी" data-en="General Info">सामान्य जानकारी</span>
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Free Consultation Section -->
-    <section class="consultation-section" id="consultation">
+    <!-- Video Call Section -->
+    <section class="video-call-section" id="video-call">
         <div class="container">
-            <h2 class="section-title" data-hi="मुफ्त वीडियो परामर्श" data-en="Free Video Consultation">मुफ्त वीडियो परामर्श</h2>
+            <h2 class="section-title" data-hi="वीडियो कॉल परामर्श" data-en="Video Call Consultation">वीडियो कॉल परामर्श</h2>
+            <p style="text-align: center; font-size: 1.2rem; margin-bottom: 40px; max-width: 800px; margin-left: auto; margin-right: auto;" data-hi="अब पंडित मुरलीधर जी से वीडियो कॉल पर सीधा परामर्श लें। व्यक्तिगत सत्र के लिए समय बुक करें।" data-en="Now get direct consultation with Pandit Murlidhar Ji on video call. Book time for personal sessions.">
+                अब पंडित मुरलीधर जी से वीडियो कॉल पर सीधा परामर्श लें। व्यक्तिगत सत्र के लिए समय बुक करें।
+            </p>
             
-            <div class="consultation-options">
-                <div class="consultation-card">
-                    <div class="consultation-badge" data-hi="मुफ्त" data-en="FREE">मुफ्त</div>
-                    <div class="consultation-icon">
+            <div class="video-call-options">
+                <div class="video-card">
+                    <div class="consultation-icon" style="background: var(--light-blue);">
                         <i class="fas fa-video"></i>
                     </div>
                     <h3 style="color: var(--neela); margin-bottom: 15px;" data-hi="15 मिनट वीडियो कॉल" data-en="15 Min Video Call">15 मिनट वीडियो कॉल</h3>
-                    <p style="margin-bottom: 20px;" data-hi="प्रारंभिक परामर्श के लिए 15 मिनट की मुफ्त वीडियो कॉल। अपनी समस्या बताएं और समाधान पाएं।" data-en="15 minutes free video call for initial consultation. Share your problem and get solutions.">प्रारंभिक परामर्श के लिए 15 मिनट की मुफ्त वीडियो कॉल। अपनी समस्या बताएं और समाधान पाएं।</p>
-                    <button class="cta-button" onclick="bookFreeConsultation()" data-hi="बुक करें" data-en="Book Now">बुक करें</button>
+                    <p style="margin-bottom: 20px;" data-hi="प्रारंभिक परामर्श के लिए 15 मिनट की वीडियो कॉल" data-en="15 minutes video call for initial consultation">प्रारंभिक परामर्श के लिए 15 मिनट की वीडियो कॉल</p>
+                    <div style="font-size: 1.8rem; font-weight: 700; color: var(--accent); margin-bottom: 20px;">₹ 500</div>
+                    <button class="cta-button" onclick="bookVideoCall(15, 500)" style="padding: 12px 30px;">
+                        <i class="fas fa-calendar-check"></i> 
+                        <span data-hi="बुक करें" data-en="Book Now">बुक करें</span>
+                    </button>
                 </div>
                 
-                <div class="consultation-card">
-                    <div class="consultation-badge" data-hi="मुफ्त" data-en="FREE">मुफ्त</div>
-                    <div class="consultation-icon">
-                        <i class="fas fa-phone-alt"></i>
+                <div class="video-card">
+                    <div class="consultation-icon" style="background: var(--light-green);">
+                        <i class="fas fa-video"></i>
                     </div>
-                    <h3 style="color: var(--neela); margin-bottom: 15px;" data-hi="फोन पर परामर्श" data-en="Phone Consultation">फोन पर परामर्श</h3>
-                    <p style="margin-bottom: 20px;" data-hi="फोन कॉल के माध्यम से निःशुल्क परामर्श। अपनी जन्म जानकारी भेजें और मार्गदर्शन प्राप्त करें।" data-en="Free consultation via phone call. Send your birth details and get guidance.">फोन कॉल के माध्यम से निःशुल्क परामर्श। अपनी जन्म जानकारी भेजें और मार्गदर्शन प्राप्त करें।</p>
-                    <button class="cta-button" onclick="openWhatsApp('phone')" data-hi="कॉल बुक करें" data-en="Book Call">कॉल बुक करें</button>
+                    <h3 style="color: var(--neela); margin-bottom: 15px;" data-hi="30 मिनट वीडियो कॉल" data-en="30 Min Video Call">30 मिनट वीडियो कॉल</h3>
+                    <p style="margin-bottom: 20px;" data-hi="विस्तृत परामर्श के लिए 30 मिनट की वीडियो कॉल" data-en="30 minutes video call for detailed consultation">विस्तृत परामर्श के लिए 30 मिनट की वीडियो कॉल</p>
+                    <div style="font-size: 1.8rem; font-weight: 700; color: var(--accent); margin-bottom: 20px;">₹ 900</div>
+                    <button class="cta-button" onclick="bookVideoCall(30, 900)" style="padding: 12px 30px;">
+                        <i class="fas fa-calendar-check"></i> 
+                        <span data-hi="बुक करें" data-en="Book Now">बुक करें</span>
+                    </button>
                 </div>
+                
+                <div class="video-card">
+                    <div class="consultation-icon" style="background: var(--light-pink);">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 style="color: var(--neela); margin-bottom: 15px;" data-hi="60 मिनट वीडियो कॉल" data-en="60 Min Video Call">60 मिनट वीडियो कॉल</h3>
+                    <p style="margin-bottom: 20px;" data-hi="संपूर्ण परामर्श के लिए 60 मिनट की वीडियो कॉल" data-en="60 minutes video call for complete consultation">संपूर्ण परामर्श के लिए 60 मिनट की वीडियो कॉल</p>
+                    <div style="font-size: 1.8rem; font-weight: 700; color: var(--accent); margin-bottom: 20px;">₹ 1,500</div>
+                    <button class="cta-button" onclick="bookVideoCall(60, 1500)" style="padding: 12px 30px;">
+                        <i class="fas fa-calendar-check"></i> 
+                        <span data-hi="बुक करें" data-en="Book Now">बुक करें</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div style="margin-top: 40px; text-align: center;">
+                <h3 style="color: var(--neela); margin-bottom: 20px;" data-hi="वीडियो कॉल प्रक्रिया:" data-en="Video Call Process:">वीडियो कॉल प्रक्रिया:</h3>
+                <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+                    <div style="text-align: center; max-width: 200px;">
+                        <div style="width: 60px; height: 60px; background: var(--dhoop); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; font-size: 24px; color: var(--neela); font-weight: bold;">1</div>
+                        <p style="font-weight: 600;" data-hi="समय बुक करें" data-en="Book Time">समय बुक करें</p>
+                    </div>
+                    <div style="text-align: center; max-width: 200px;">
+                        <div style="width: 60px; height: 60px; background: var(--dhoop); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; font-size: 24px; color: var(--neela); font-weight: bold;">2</div>
+                        <p style="font-weight: 600;" data-hi="भुगतान करें" data-en="Make Payment">भुगतान करें</p>
+                    </div>
+                    <div style="text-align: center; max-width: 200px;">
+                        <div style="width: 60px; height: 60px; background: var(--dhoop); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; font-size: 24px; color: var(--neela); font-weight: bold;">3</div>
+                        <p style="font-weight: 600;" data-hi="लिंक प्राप्त करें" data-en="Get Link">लिंक प्राप्त करें</p>
+                    </div>
+                    <div style="text-align: center; max-width: 200px;">
+                        <div style="width: 60px; height: 60px; background: var(--dhoop); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; font-size: 24px; color: var(--neela); font-weight: bold;">4</div>
+                        <p style="font-weight: 600;" data-hi="वीडियो कॉल जुड़ें" data-en="Join Video Call">वीडियो कॉल जुड़ें</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Message Section -->
+    <section class="whatsapp-message-section" id="whatsapp-message">
+        <div class="container">
+            <div class="whatsapp-icon">
+                <i class="fab fa-whatsapp"></i>
+            </div>
+            <h2 style="color: white; margin-bottom: 20px;" data-hi="सीधे WhatsApp पर संदेश भेजें" data-en="Send Message Directly on WhatsApp">सीधे WhatsApp पर संदेश भेजें</h2>
+            <p style="color: white; font-size: 1.2rem; margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;" data-hi="किसी भी प्रश्न, जानकारी या परामर्श के लिए सीधे WhatsApp पर संदेश भेजें। पूरी जानकारी के साथ तुरंत जवाब मिलेगा।" data-en="Send message directly on WhatsApp for any questions, information or consultation. Get immediate response with complete information.">
+                किसी भी प्रश्न, जानकारी या परामर्श के लिए सीधे WhatsApp पर संदेश भेजें। पूरी जानकारी के साथ तुरंत जवाब मिलेगा।
+            </p>
+            
+            <div class="whatsapp-buttons">
+                <button class="cta-button" onclick="sendWhatsApp('general')" style="background: white; color: #25D366; width: 100%;">
+                    <i class="fab fa-whatsapp"></i> 
+                    <span data-hi="सामान्य जानकारी" data-en="General Information">सामान्य जानकारी</span>
+                </button>
+                
+                <button class="cta-button" onclick="sendWhatsApp('puja_info')" style="background: white; color: #25D366; width: 100%;">
+                    <i class="fab fa-whatsapp"></i> 
+                    <span data-hi="पूजा की जानकारी" data-en="Puja Information">पूजा की जानकारी</span>
+                </button>
+                
+                <button class="cta-button" onclick="sendWhatsApp('consultation')" style="background: white; color: #25D366; width: 100%;">
+                    <i class="fab fa-whatsapp"></i> 
+                    <span data-hi="परामर्श के लिए" data-en="For Consultation">परामर्श के लिए</span>
+                </button>
+                
+                <button class="cta-button" onclick="sendWhatsApp('urgent')" style="background: white; color: #25D366; width: 100%;">
+                    <i class="fab fa-whatsapp"></i> 
+                    <span data-hi="जरूरी संपर्क" data-en="Urgent Contact">जरूरी संपर्क</span>
+                </button>
+            </div>
+            
+            <div style="margin-top: 40px; background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                <h3 style="color: white; margin-bottom: 15px;" data-hi="संदेश में शामिल जानकारी:" data-en="Information to include in message:">संदेश में शामिल जानकारी:</h3>
+                <ul style="color: white; text-align: left; list-style-position: inside;">
+                    <li data-hi="आपका नाम और फोन नंबर" data-en="Your name and phone number">आपका नाम और फोन नंबर</li>
+                    <li data-hi="पूजा का प्रकार और तिथि" data-en="Type of puja and date">पूजा का प्रकार और तिथि</li>
+                    <li data-hi="विशेष अनुरोध (यदि कोई हो)" data-en="Special request (if any)">विशेष अनुरोध (यदि कोई हो)</li>
+                    <li data-hi="समय और स्थान की जानकारी" data-en="Time and location information">समय और स्थान की जानकारी</li>
+                    <li data-hi="भुगतान विवरण" data-en="Payment details">भुगतान विवरण</li>
+                </ul>
             </div>
         </div>
     </section>
@@ -1874,7 +1965,7 @@
                             <h4 data-hi="परामर्श समय" data-en="Consultation Hours">परामर्श समय</h4>
                             <p><strong data-hi="सोमवार - शनिवार:" data-en="Monday - Saturday:">सोमवार - शनिवार:</strong> <span data-hi="10:00 AM - 6:00 PM" data-en="10:00 AM - 6:00 PM">10:00 AM - 6:00 PM</span></p>
                             <p><strong data-hi="रविवार:" data-en="Sunday:">रविवार:</strong> <span data-hi="विशेष पूजा के लिए ही" data-en="Only for special pujas">विशेष पूजा के लिए ही</span></p>
-                            <p data-hi="फोन पर संपर्क से पहले अपॉइंटमेंट लें" data-en="Take appointment before phone contact">फोन पर संपर्क से पहले अपॉइंटमेंट लें</span></p>
+                            <p data-hi="वीडियो कॉल के लिए पहले अपॉइंटमेंट लें" data-en="Take appointment first for video call">वीडियो कॉल के लिए पहले अपॉइंटमेंट लें</span></p>
                         </div>
                     </div>
                 </div>
@@ -1886,8 +1977,8 @@
                     </div>
                     
                     <div class="form-group">
-                        <label class="form-label" for="contactPhone" data-hi="मोबाइल नंबर *" data-en="Mobile Number *">मोबाइल नंबर *</label>
-                        <input type="tel" class="form-control" id="contactPhone" required data-hi-placeholder="98XXXXXXXX" data-en-placeholder="98XXXXXXXX">
+                        <label class="form-label" for="contactPhone" data-hi="WhatsApp नंबर *" data-en="WhatsApp Number *">WhatsApp नंबर *</label>
+                        <input type="tel" class="form-control" id="contactPhone" required data-hi-placeholder="98XXXXXXXX" data-en-placeholder="98XXXXXXXX" pattern="[0-9]{10}">
                     </div>
                     
                     <div class="form-group">
@@ -1914,7 +2005,7 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-about">
-                    <div class="footer-logo">पंडित मुरलीधर जी नागर</div>
+                    <div class="footer-logo">गुरुकृपा ज्योतिष</div>
                     <p data-hi="35+ वर्षों के अनुभव के साथ ज्योतिष एवं पूजा सेवाएं। गुरु-शिष्य परंपरा से प्राप्त ज्ञान के आधार पर सटीक मार्गदर्शन।" data-en="35+ years of experience in astrology and puja services. Accurate guidance based on knowledge from Guru-Shishya tradition.">35+ वर्षों के अनुभव के साथ ज्योतिष एवं पूजा सेवाएं। गुरु-शिष्य परंपरा से प्राप्त ज्ञान के आधार पर सटीक मार्गदर्शन।</p>
                     <div style="margin-top: 20px;">
                         <p><strong>ॐ सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः।</strong></p>
@@ -1931,6 +2022,7 @@
                             <li><a href="#services" data-hi="सेवाएं" data-en="Services">सेवाएं</a></li>
                             <li><a href="#pujas" data-hi="पूजाएं" data-en="Pujas">पूजाएं</a></li>
                             <li><a href="#booking" data-hi="बुकिंग" data-en="Booking">बुकिंग</a></li>
+                            <li><a href="#video-call" data-hi="वीडियो कॉल" data-en="Video Call">वीडियो कॉल</a></li>
                             <li><a href="#contact" data-hi="संपर्क" data-en="Contact">संपर्क</a></li>
                         </ul>
                     </div>
@@ -1951,17 +2043,87 @@
             <div class="divider"></div>
             
             <div class="copyright">
-                <p>© 2023 पंडित मुरलीधर जी नागर - सर्वाधिकार सुरक्षित। | वेबसाइट डिज़ाइन: ज्योतिष सेवा</p>
+                <p>© 2023 गुरुकृपा ज्योतिष - पंडित मुरलीधर जी नागर | सर्वाधिकार सुरक्षित।</p>
                 <p style="margin-top: 10px; font-size: 0.9rem;">18, सरदार पारिशर कॉलोनी, मैक्सी रोड, उज्जैन, मध्य प्रदेश - 456010</p>
             </div>
         </div>
     </footer>
 
     <!-- Floating WhatsApp Button -->
-    <div class="floating-whatsapp" onclick="openWhatsApp('quick')">
+    <div class="floating-whatsapp" onclick="sendWhatsApp('quick')">
         <i class="fab fa-whatsapp"></i>
     </div>
 
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2 class="modal-title" id="modalTitle">सफलता!</h2>
+            <p id="modalMessage">आपका अनुरोध सफलतापूर्वक प्राप्त हो गया है।</p>
+            <button class="cta-button" onclick="closeModal()" style="margin-top: 20px;">ठीक है</button>
+        </div>
+    </div>
+
+    <!-- Video Call Booking Modal -->
+    <div class="modal" id="videoCallModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="modal-icon">
+                <i class="fas fa-video"></i>
+            </div>
+            <h2 class="modal-title" data-hi="वीडियो कॉल बुकिंग" data-en="Video Call Booking">वीडियो कॉल बुकिंग</h2>
+            <form id="videoCallForm">
+                <div class="form-group">
+                    <label class="form-label" for="vcName" data-hi="आपका नाम *" data-en="Your Name *">आपका नाम *</label>
+                    <input type="text" class="form-control" id="vcName" required>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="vcPhone" data-hi="WhatsApp नंबर *" data-en="WhatsApp Number *">WhatsApp नंबर *</label>
+                    <input type="tel" class="form-control" id="vcPhone" required pattern="[0-9]{10}">
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="vcDuration" data-hi="अवधि *" data-en="Duration *">अवधि *</label>
+                    <input type="text" class="form-control" id="vcDuration" readonly>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="vcAmount" data-hi="राशि *" data-en="Amount *">राशि *</label>
+                    <input type="text" class="form-control" id="vcAmount" readonly>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="vcDate" data-hi="प्रस्तावित तिथि *" data-en="Proposed Date *">प्रस्तावित तिथि *</label>
+                    <input type="date" class="form-control" id="vcDate" required>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="vcTime" data-hi="प्रस्तावित समय *" data-en="Proposed Time *">प्रस्तावित समय *</label>
+                    <select class="form-control" id="vcTime" required>
+                        <option value="" data-hi="समय चुनें" data-en="Select Time">समय चुनें</option>
+                        <option value="10:00 AM" data-hi="10:00 AM" data-en="10:00 AM">10:00 AM</option>
+                        <option value="11:00 AM" data-hi="11:00 AM" data-en="11:00 AM">11:00 AM</option>
+                        <option value="12:00 PM" data-hi="12:00 PM" data-en="12:00 PM">12:00 PM</option>
+                        <option value="3:00 PM" data-hi="3:00 PM" data-en="3:00 PM">3:00 PM</option>
+                        <option value="4:00 PM" data-hi="4:00 PM" data-en="4:00 PM">4:00 PM</option>
+                        <option value="5:00 PM" data-hi="5:00 PM" data-en="5:00 PM">5:00 PM</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="cta-button" style="width: 100%;">
+                    <i class="fas fa-calendar-check"></i> 
+                    <span data-hi="बुक करें और भुगतान करें" data-en="Book and Pay">बुक करें और भुगतान करें</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Payment Modal (Dynamically created) -->
+    
     <script>
         // Language Switching Functionality
         document.addEventListener('DOMContentLoaded', function() {
@@ -2009,6 +2171,33 @@
             } else if (savedLang === 'gu') {
                 langBtn.querySelector('span').textContent = 'ગુજરાતી';
             }
+            
+            // Set minimum date for booking to today
+            const today = new Date();
+            const yyyy = today.getFullYear();
+            const mm = String(today.getMonth() + 1).padStart(2, '0');
+            const dd = String(today.getDate()).padStart(2, '0');
+            const minDate = `${yyyy}-${mm}-${dd}`;
+            
+            // Set for all date inputs
+            document.getElementById('date').min = minDate;
+            document.getElementById('vcDate').min = minDate;
+            document.getElementById('birthDate').max = minDate; // Birth date should be in past
+            
+            // Set default date to 3 days from today
+            const futureDate = new Date();
+            futureDate.setDate(futureDate.getDate() + 3);
+            const futureYYYY = futureDate.getFullYear();
+            const futureMM = String(futureDate.getMonth() + 1).padStart(2, '0');
+            const futureDD = String(futureDate.getDate()).padStart(2, '0');
+            const defaultDate = `${futureYYYY}-${futureMM}-${futureDD}`;
+            
+            document.getElementById('date').value = defaultDate;
+            document.getElementById('vcDate').value = defaultDate;
+            
+            // Initialize video call booking data
+            window.selectedDuration = 15;
+            window.selectedAmount = 500;
         });
         
         function switchLanguage(lang) {
@@ -2083,87 +2272,171 @@
             }
         });
         
-        // Set minimum date for booking to today
-        const today = new Date();
-        const yyyy = today.getFullYear();
-        const mm = String(today.getMonth() + 1).padStart(2, '0');
-        const dd = String(today.getDate()).padStart(2, '0');
-        const minDate = `${yyyy}-${mm}-${dd}`;
-        document.getElementById('date').min = minDate;
-        
-        // Set default date to 3 days from today
-        const futureDate = new Date();
-        futureDate.setDate(futureDate.getDate() + 3);
-        const futureYYYY = futureDate.getFullYear();
-        const futureMM = String(futureDate.getMonth() + 1).padStart(2, '0');
-        const futureDD = String(futureDate.getDate()).padStart(2, '0');
-        const defaultDate = `${futureYYYY}-${futureMM}-${futureDD}`;
-        document.getElementById('date').value = defaultDate;
-        
-        // Form submissions
+        // 1. Puja Booking with WhatsApp Confirmation (NEW FEATURE)
         document.getElementById('bookingForm').addEventListener('submit', function(e) {
             e.preventDefault();
             
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const email = document.getElementById('email').value;
+            const puja = document.getElementById('puja').value;
+            const date = document.getElementById('date').value;
+            const message = document.getElementById('message').value;
+            
+            // Format date
+            const bookingDate = new Date(date);
+            const formattedDate = bookingDate.toLocaleDateString('hi-IN', {
+                day: 'numeric',
+                month: 'long',
+                year: 'numeric'
+            });
+            
+            // Create WhatsApp message
+            const whatsappMessage = `नमस्ते, मैं ${name} हूँ। मैंने पूजा बुक की है:
+
+📋 *बुकिंग विवरण:*
+• नाम: ${name}
+• फोन: ${phone}
+• ईमेल: ${email || 'नहीं दिया'}
+• पूजा: ${puja}
+• तिथि: ${formattedDate}
+${message ? `• विशेष अनुरोध: ${message}` : ''}
+
+कृपया इस बुकिंग की पुष्टि करें और आगे की प्रक्रिया बताएं।`;
+
+            // Encode message for WhatsApp
+            const encodedMessage = encodeURIComponent(whatsappMessage);
+            const whatsappURL = `https://wa.me/919977892793?text=${encodedMessage}`;
+            
+            // Show note
+            document.getElementById('bookingNote').style.display = 'block';
+            
+            // Open WhatsApp after 2 seconds
+            setTimeout(() => {
+                window.open(whatsappURL, '_blank');
+            }, 2000);
+            
             // Show success modal
-            const bookingModal = `
-                <div class="modal" id="bookingModal">
-                    <div class="modal-content">
-                        <button class="modal-close" onclick="closeModal('bookingModal')">&times;</button>
-                        <div class="modal-icon">
-                            <i class="fas fa-check-circle"></i>
-                        </div>
-                        <h2 class="modal-title" data-hi="बुकिंग सफल!" data-en="Booking Successful!">बुकिंग सफल!</h2>
-                        <p data-hi="आपकी पूजा बुकिंग सफलतापूर्वक प्राप्त हो गई है। पंडित मुरलीधर जी नागर की टीम आपसे 24 घंटे के भीतर फोन पर संपर्क करेगी।" data-en="Your puja booking has been successfully received. Pandit Murlidhar Ji Nagar's team will contact you within 24 hours.">आपकी पूजा बुकिंग सफलतापूर्वक प्राप्त हो गई है। पंडित मुरलीधर जी नागर की टीम आपसे 24 घंटे के भीतर फोन पर संपर्क करेगी।</p>
-                        <p data-hi="किसी भी प्रश्न के लिए कृपया +91 99778 92793 पर संपर्क करें।" data-en="For any queries please contact +91 99778 92793.">किसी भी प्रश्न के लिए कृपया +91 99778 92793 पर संपर्क करें।</p>
-                        <button class="cta-button" onclick="closeModal('bookingModal')" style="margin-top: 20px;" data-hi="ठीक है" data-en="OK">ठीक है</button>
-                    </div>
-                </div>
-            `;
-            
-            // Add modal to body
-            const modalContainer = document.createElement('div');
-            modalContainer.innerHTML = bookingModal;
-            document.body.appendChild(modalContainer);
-            
-            // Show modal
-            document.getElementById('bookingModal').style.display = 'flex';
+            showModal('बुकिंग सफल!', 'आपकी पूजा बुकिंग की जानकारी WhatsApp पर भेज दी गई है। पंडित जी जल्द ही आपसे संपर्क करेंगे।');
             
             // Reset form
             this.reset();
+            const today = new Date();
+            const futureDate = new Date();
+            futureDate.setDate(today.getDate() + 3);
+            const futureYYYY = futureDate.getFullYear();
+            const futureMM = String(futureDate.getMonth() + 1).padStart(2, '0');
+            const futureDD = String(futureDate.getDate()).padStart(2, '0');
+            const defaultDate = `${futureYYYY}-${futureMM}-${futureDD}`;
             document.getElementById('date').value = defaultDate;
         });
         
-        document.getElementById('contactForm').addEventListener('submit', function(e) {
+        // 2. WhatsApp Message Function (NEW FEATURE)
+        function sendWhatsApp(type) {
+            const phoneNumber = '919977892793';
+            let message = '';
+            const currentLang = localStorage.getItem('selectedLanguage') || 'hi';
+            
+            if (currentLang === 'hi') {
+                switch(type) {
+                    case 'general':
+                        message = 'नमस्ते, मुझे पंडित मुरलीधर जी नागर की सेवाओं के बारे में सामान्य जानकारी चाहिए। कृपया मुझे विस्तृत जानकारी भेजें।';
+                        break;
+                    case 'puja_info':
+                        message = 'नमस्ते, मुझे विभिन्न पूजाओं की कीमत, अवधि और प्रक्रिया के बारे में जानकारी चाहिए। कृपया सभी पूजाओं की विस्तृत जानकारी भेजें।';
+                        break;
+                    case 'consultation':
+                        message = 'नमस्ते, मुझे पंडित मुरलीधर जी से परामर्श लेना है। कृपया उपलब्ध समय और प्रक्रिया के बारे में बताएं।';
+                        break;
+                    case 'urgent':
+                        message = 'नमस्ते, मुझे पंडित मुरलीधर जी से जरूरी बात करनी है। कृपया तुरंत संपर्क करें।';
+                        break;
+                    case 'quick':
+                        message = 'नमस्ते, मुझे पंडित मुरलीधर जी से बात करनी है।';
+                        break;
+                }
+            } else {
+                switch(type) {
+                    case 'general':
+                        message = 'Hello, I want general information about Pandit Murlidhar Ji Nagar services. Please send me detailed information.';
+                        break;
+                    case 'puja_info':
+                        message = 'Hello, I want information about different pujas, their prices, duration and process. Please send detailed information of all pujas.';
+                        break;
+                    case 'consultation':
+                        message = 'Hello, I want to take consultation from Pandit Murlidhar Ji. Please tell me about available time and process.';
+                        break;
+                    case 'urgent':
+                        message = 'Hello, I need to talk to Pandit Murlidhar Ji urgently. Please contact immediately.';
+                        break;
+                    case 'quick':
+                        message = 'Hello, I want to talk to Pandit Murlidhar Ji.';
+                        break;
+                }
+            }
+            
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+            window.open(whatsappURL, '_blank');
+        }
+        
+        // 3. Video Call Booking (NEW FEATURE)
+        function showVideoCallOptions() {
+            document.getElementById('video-call').scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        function bookVideoCall(duration, amount) {
+            window.selectedDuration = duration;
+            window.selectedAmount = amount;
+            
+            document.getElementById('vcDuration').value = `${duration} मिनट`;
+            document.getElementById('vcAmount').value = `₹ ${amount}`;
+            document.getElementById('videoCallModal').style.display = 'flex';
+        }
+        
+        document.getElementById('videoCallForm').addEventListener('submit', function(e) {
             e.preventDefault();
             
-            // Show success message
-            const contactModal = `
-                <div class="modal" id="contactModal">
-                    <div class="modal-content">
-                        <button class="modal-close" onclick="closeModal('contactModal')">&times;</button>
-                        <div class="modal-icon">
-                            <i class="fas fa-check-circle"></i>
-                        </div>
-                        <h2 class="modal-title" data-hi="संदेश भेजा गया!" data-en="Message Sent!">संदेश भेजा गया!</h2>
-                        <p data-hi="आपका संदेश सफलतापूर्वक भेज दिया गया है। पंडित जी आपसे शीघ्र ही संपर्क करेंगे।" data-en="Your message has been sent successfully. Pandit Ji will contact you soon.">आपका संदेश सफलतापूर्वक भेज दिया गया है। पंडित जी आपसे शीघ्र ही संपर्क करेंगे।</p>
-                        <button class="cta-button" onclick="closeModal('contactModal')" style="margin-top: 20px;" data-hi="ठीक है" data-en="OK">ठीक है</button>
-                    </div>
-                </div>
-            `;
+            const name = document.getElementById('vcName').value;
+            const phone = document.getElementById('vcPhone').value;
+            const duration = document.getElementById('vcDuration').value;
+            const amount = document.getElementById('vcAmount').value;
+            const date = document.getElementById('vcDate').value;
+            const time = document.getElementById('vcTime').value;
             
-            // Add modal to body
-            const modalContainer = document.createElement('div');
-            modalContainer.innerHTML = contactModal;
-            document.body.appendChild(modalContainer);
+            // Format date
+            const bookingDate = new Date(date);
+            const formattedDate = bookingDate.toLocaleDateString('hi-IN', {
+                day: 'numeric',
+                month: 'long',
+                year: 'numeric'
+            });
             
-            // Show modal
-            document.getElementById('contactModal').style.display = 'flex';
+            // Create WhatsApp message
+            const whatsappMessage = `नमस्ते, मैं ${name} हूँ। मैंने वीडियो कॉल बुक की है:
+
+🎥 *वीडियो कॉल बुकिंग:*
+• नाम: ${name}
+• फोन: ${phone}
+• अवधि: ${duration}
+• राशि: ${amount}
+• तिथि: ${formattedDate}
+• समय: ${time}
+
+कृपया इस बुकिंग की पुष्टि करें और भुगतान के बारे में जानकारी दें।`;
+
+            // Encode message for WhatsApp
+            const encodedMessage = encodeURIComponent(whatsappMessage);
+            const whatsappURL = `https://wa.me/919977892793?text=${encodedMessage}`;
             
-            // Reset form
-            this.reset();
+            // Close modal
+            closeModal();
+            
+            // Show payment modal
+            showPaymentModal(window.selectedAmount, name, phone, 'video_call', whatsappMessage);
         });
         
-        // Feature 1: Online Payments
+        // 4. Payment Integration (ENHANCED)
         function showPaymentOptions() {
             document.getElementById('paymentSection').style.display = 'block';
             document.getElementById('kundaliSection').style.display = 'none';
@@ -2175,66 +2448,216 @@
         
         function initiatePayment(method) {
             const amount = 3100; // Default amount for puja
-            const options = {
-                key: 'rzp_test_YOUR_KEY_ID', // Replace with your Razorpay key
-                amount: amount * 100, // Amount in paise
-                currency: 'INR',
-                name: 'Pandit Murlidhar Ji Nagar',
-                description: 'Puja Booking Payment',
-                image: 'https://images.unsplash.com/photo-1591382386627-349b692688ff?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80',
-                handler: function(response) {
-                    const paymentModal = `
-                        <div class="modal" id="paymentModal">
-                            <div class="modal-content">
-                                <button class="modal-close" onclick="closeModal('paymentModal')">&times;</button>
-                                <div class="modal-icon">
-                                    <i class="fas fa-check-circle"></i>
-                                </div>
-                                <h2 class="modal-title" data-hi="भुगतान सफल!" data-en="Payment Successful!">भुगतान सफल!</h2>
-                                <p data-hi="आपका भुगतान सफलतापूर्वक हो गया है। भुगतान आईडी:" data-en="Your payment has been successful. Payment ID:">आपका भुगतान सफलतापूर्वक हो गया है। भुगतान आईडी: ${response.razorpay_payment_id}</p>
-                                <p data-hi="आपकी पूजा बुकिंग की प्रक्रिया शुरू हो गई है।" data-en="Your puja booking process has started.">आपकी पूजा बुकिंग की प्रक्रिया शुरू हो गई है।</p>
-                                <button class="cta-button" onclick="closeModal('paymentModal')" style="margin-top: 20px;" data-hi="ठीक है" data-en="OK">ठीक है</button>
+            showPaymentModal(amount, '', '', method);
+        }
+        
+        function showPaymentModal(amount, name, phone, type, whatsappMessage = '') {
+            const currentLang = localStorage.getItem('selectedLanguage') || 'hi';
+            const paymentModal = `
+                <div class="modal" id="paymentModal">
+                    <div class="modal-content">
+                        <button class="modal-close" onclick="closeModal()">&times;</button>
+                        <div class="modal-icon">
+                            <i class="fas fa-rupee-sign"></i>
+                        </div>
+                        <h2 class="modal-title">${currentLang === 'hi' ? 'भुगतान करें' : 'Make Payment'}</h2>
+                        <p>${currentLang === 'hi' ? 'कृपया भुगतान के लिए नीचे दिए विकल्पों में से एक चुनें:' : 'Please choose one of the options below for payment:'}</p>
+                        
+                        <div style="margin-bottom: 30px;">
+                            <div style="font-size: 1.5rem; font-weight: 700; color: var(--accent); text-align: center; margin-bottom: 20px;">
+                                ${currentLang === 'hi' ? 'राशि:' : 'Amount:'} ₹ ${amount}
+                            </div>
+                            
+                            <div style="display: flex; flex-direction: column; gap: 15px;">
+                                <button class="cta-button" onclick="processPayment(${amount}, 'razorpay')" style="width: 100%; padding: 15px;">
+                                    <i class="fas fa-credit-card"></i> ${currentLang === 'hi' ? 'ऑनलाइन भुगतान (कार्ड/UPI/नेट बैंकिंग)' : 'Online Payment (Card/UPI/Net Banking)'}
+                                </button>
+                                
+                                <button class="cta-button" onclick="processPayment(${amount}, 'whatsapp')" style="width: 100%; padding: 15px; background: #25D366;">
+                                    <i class="fab fa-whatsapp"></i> ${currentLang === 'hi' ? 'WhatsApp पर भुगतान जानकारी' : 'Payment Info on WhatsApp'}
+                                </button>
+                                
+                                <button class="cta-button" onclick="showBankDetails(${amount})" style="width: 100%; padding: 15px; background: var(--neela);">
+                                    <i class="fas fa-university"></i> ${currentLang === 'hi' ? 'बैंक ट्रांसफर विवरण' : 'Bank Transfer Details'}
+                                </button>
                             </div>
                         </div>
-                    `;
-                    
-                    // Add modal to body
-                    const modalContainer = document.createElement('div');
-                    modalContainer.innerHTML = paymentModal;
-                    document.body.appendChild(modalContainer);
-                    
-                    // Show modal
-                    document.getElementById('paymentModal').style.display = 'flex';
-                },
-                prefill: {
-                    name: 'Customer Name',
-                    email: 'customer@example.com',
-                    contact: '9999999999'
-                },
-                notes: {
-                    address: 'Ujjain, Madhya Pradesh'
-                },
-                theme: {
-                    color: '#138808'
-                }
-            };
+                    </div>
+                </div>
+            `;
             
-            const rzp = new Razorpay(options);
-            rzp.open();
+            // Add modal to body
+            const modalContainer = document.createElement('div');
+            modalContainer.innerHTML = paymentModal;
+            document.body.appendChild(modalContainer);
+            
+            // Store data for later use
+            if (whatsappMessage) {
+                modalContainer.querySelector('#paymentModal').setAttribute('data-whatsapp-message', whatsappMessage);
+            }
+            
+            // Store name and phone if provided
+            if (name) modalContainer.querySelector('#paymentModal').setAttribute('data-name', name);
+            if (phone) modalContainer.querySelector('#paymentModal').setAttribute('data-phone', phone);
+            
+            // Show modal
+            document.getElementById('paymentModal').style.display = 'flex';
+        }
+        
+        function processPayment(amount, method) {
+            if (method === 'razorpay') {
+                // Razorpay Payment Integration
+                const modal = document.querySelector('#paymentModal');
+                const name = modal ? modal.getAttribute('data-name') : 'ग्राहक';
+                const phone = modal ? modal.getAttribute('data-phone') : '9999999999';
+                
+                const options = {
+                    key: 'rzp_test_YOUR_KEY_ID', // Replace with your Razorpay key
+                    amount: amount * 100, // Amount in paise
+                    currency: 'INR',
+                    name: 'गुरुकृपा ज्योतिष',
+                    description: 'पूजा/परामर्श भुगतान',
+                    image: 'https://images.unsplash.com/photo-1591382386627-349b692688ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80',
+                    handler: function(response) {
+                        const currentLang = localStorage.getItem('selectedLanguage') || 'hi';
+                        showModal(
+                            currentLang === 'hi' ? 'भुगतान सफल!' : 'Payment Successful!',
+                            `${currentLang === 'hi' ? 'भुगतान आईडी:' : 'Payment ID:'} ${response.razorpay_payment_id}\n${currentLang === 'hi' ? 'कन्फर्मेशन WhatsApp पर भेजा जाएगा।' : 'Confirmation will be sent on WhatsApp.'}`
+                        );
+                        
+                        // Send WhatsApp confirmation
+                        const modal = document.querySelector('#paymentModal');
+                        const whatsappMessage = modal ? modal.getAttribute('data-whatsapp-message') : '';
+                        
+                        if (whatsappMessage) {
+                            const paymentConfirmation = whatsappMessage + `\n\n💳 *${currentLang === 'hi' ? 'भुगतान विवरण:' : 'Payment Details:'}*\n• ${currentLang === 'hi' ? 'भुगतान आईडी:' : 'Payment ID:'} ${response.razorpay_payment_id}\n• ${currentLang === 'hi' ? 'राशि:' : 'Amount:'} ₹ ${amount}\n• ${currentLang === 'hi' ? 'स्थिति:' : 'Status:'} ${currentLang === 'hi' ? 'सफल' : 'Successful'}`;
+                            const encodedMessage = encodeURIComponent(paymentConfirmation);
+                            const whatsappURL = `https://wa.me/919977892793?text=${encodedMessage}`;
+                            setTimeout(() => window.open(whatsappURL, '_blank'), 1000);
+                        }
+                    },
+                    prefill: {
+                        name: name,
+                        email: 'customer@example.com',
+                        contact: phone
+                    },
+                    theme: {
+                        color: '#138808'
+                    }
+                };
+                
+                const rzp = new Razorpay(options);
+                rzp.open();
+                
+            } else if (method === 'whatsapp') {
+                // WhatsApp payment information
+                const modal = document.querySelector('#paymentModal');
+                const whatsappMessage = modal ? modal.getAttribute('data-whatsapp-message') : '';
+                const currentLang = localStorage.getItem('selectedLanguage') || 'hi';
+                
+                let paymentMessage = `${currentLang === 'hi' ? 'भुगतान जानकारी:' : 'Payment Information:'}
+
+💰 *${currentLang === 'hi' ? 'भुगतान विवरण:' : 'Payment Details:'}*
+• ${currentLang === 'hi' ? 'राशि:' : 'Amount:'} ₹ ${amount}
+• ${currentLang === 'hi' ? 'UPI ID:' : 'UPI ID:'} panditmurlidhar@upi
+• ${currentLang === 'hi' ? 'बैंक:' : 'Bank:'} SBI
+• ${currentLang === 'hi' ? 'खाता संख्या:' : 'Account Number:'} XXXX XXXX XXXX
+• ${currentLang === 'hi' ? 'IFSC:' : 'IFSC:'} SBIN000XXXX
+
+${currentLang === 'hi' ? 'कृपया भुगतान करने के बाद पुष्टि संदेश भेजें।' : 'Please send confirmation message after payment.'}`;
+                
+                if (whatsappMessage) {
+                    paymentMessage = whatsappMessage + '\n\n' + paymentMessage;
+                }
+                
+                const encodedMessage = encodeURIComponent(paymentMessage);
+                const whatsappURL = `https://wa.me/919977892793?text=${encodedMessage}`;
+                window.open(whatsappURL, '_blank');
+            }
+            
+            closeModal();
+        }
+        
+        function showBankDetails(amount) {
+            const currentLang = localStorage.getItem('selectedLanguage') || 'hi';
+            const bankModal = `
+                <div class="modal" id="bankModal">
+                    <div class="modal-content">
+                        <button class="modal-close" onclick="closeModal()">&times;</button>
+                        <div class="modal-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <h2 class="modal-title">${currentLang === 'hi' ? 'बैंक विवरण' : 'Bank Details'}</h2>
+                        
+                        <div style="text-align: left; margin-bottom: 30px;">
+                            <div style="margin-bottom: 15px;">
+                                <strong>${currentLang === 'hi' ? 'बैंक का नाम:' : 'Bank Name:'}</strong> State Bank of India
+                            </div>
+                            <div style="margin-bottom: 15px;">
+                                <strong>${currentLang === 'hi' ? 'खाता धारक:' : 'Account Holder:'}</strong> मुरलीधर नागर
+                            </div>
+                            <div style="margin-bottom: 15px;">
+                                <strong>${currentLang === 'hi' ? 'खाता संख्या:' : 'Account Number:'}</strong> XXXX XXXX XXXX
+                            </div>
+                            <div style="margin-bottom: 15px;">
+                                <strong>${currentLang === 'hi' ? 'IFSC कोड:' : 'IFSC Code:'}</strong> SBIN000XXXX
+                            </div>
+                            <div style="margin-bottom: 15px;">
+                                <strong>${currentLang === 'hi' ? 'शाखा:' : 'Branch:'}</strong> उज्जैन, मध्य प्रदेश
+                            </div>
+                            <div style="margin-bottom: 15px;">
+                                <strong>${currentLang === 'hi' ? 'राशि:' : 'Amount:'}</strong> ₹ ${amount}
+                            </div>
+                        </div>
+                        
+                        <button class="cta-button" onclick="sendBankDetails(${amount})" style="width: 100%;">
+                            <i class="fab fa-whatsapp"></i> ${currentLang === 'hi' ? 'WhatsApp पर विवरण भेजें' : 'Send Details on WhatsApp'}
+                        </button>
+                    </div>
+                </div>
+            `;
+            
+            // Add modal to body
+            const modalContainer = document.createElement('div');
+            modalContainer.innerHTML = bankModal;
+            document.body.appendChild(modalContainer);
+            
+            // Show modal
+            document.getElementById('bankModal').style.display = 'flex';
+        }
+        
+        function sendBankDetails(amount) {
+            const currentLang = localStorage.getItem('selectedLanguage') || 'hi';
+            const bankMessage = `${currentLang === 'hi' ? 'बैंक विवरण:' : 'Bank Details:'}
+
+🏦 *${currentLang === 'hi' ? 'बैंक विवरण:' : 'Bank Details:'}*
+• ${currentLang === 'hi' ? 'बैंक:' : 'Bank:'} State Bank of India
+• ${currentLang === 'hi' ? 'खाता धारक:' : 'Account Holder:'} मुरलीधर नागर
+• ${currentLang === 'hi' ? 'खाता संख्या:' : 'Account Number:'} XXXX XXXX XXXX
+• ${currentLang === 'hi' ? 'IFSC:' : 'IFSC:'} SBIN000XXXX
+• ${currentLang === 'hi' ? 'शाखा:' : 'Branch:'} उज्जैन, मध्य प्रदेश
+• ${currentLang === 'hi' ? 'राशि:' : 'Amount:'} ₹ ${amount}
+
+${currentLang === 'hi' ? 'कृपया भुगतान करने के बाद पुष्टि संदेश भेजें।' : 'Please send confirmation message after payment.'}`;
+            
+            const encodedMessage = encodeURIComponent(bankMessage);
+            const whatsappURL = `https://wa.me/919977892793?text=${encodedMessage}`;
+            window.open(whatsappURL, '_blank');
+            closeModal();
         }
         
         function copyUPI() {
-            const upiId = 'panditji-astrology@upi';
+            const upiId = 'panditmurlidhar@upi';
             navigator.clipboard.writeText(upiId).then(() => {
                 const currentLang = localStorage.getItem('selectedLanguage') || 'hi';
                 const message = currentLang === 'hi' 
-                    ? 'UPI ID क्लिपबोर्ड पर कॉपी हो गई: ' + upiId 
-                    : 'UPI ID copied to clipboard: ' + upiId;
-                alert(message);
+                    ? `UPI ID कॉपी हुआ: ${upiId}\nअब आप इसे किसी UPI ऐप में पेस्ट कर सकते हैं।`
+                    : `UPI ID copied: ${upiId}\nNow you can paste it in any UPI app.`;
+                showModal(currentLang === 'hi' ? 'UPI ID कॉपी हुआ!' : 'UPI ID Copied!', message);
             });
         }
         
-        // Feature 3: Kundali Generator
+        // Feature 2: Kundali Generator
         function showKundaliGenerator() {
             document.getElementById('kundaliSection').style.display = 'block';
             document.getElementById('paymentSection').style.display = 'none';
@@ -2322,7 +2745,7 @@
                             </div>
                         </div>
                         <div style="margin-top: 20px; padding: 20px; background: var(--light-blue); border-radius: 10px;">
-                            <strong>${currentLang === 'hi' ? 'सुझाव:' : 'Suggestion:'}</strong> ${currentLang === 'hi' ? 'अपनी कुंडली का पूर्ण विश्लेषण और उपायों के लिए पंडित जी से परामर्श करें। वीडियो कॉल पर मुफ्त परामर्श उपलब्ध है।' : 'Consult Pandit Ji for complete analysis and remedies of your kundali. Free consultation available on video call.'}
+                            <strong>${currentLang === 'hi' ? 'सुझाव:' : 'Suggestion:'}</strong> ${currentLang === 'hi' ? 'अपनी कुंडली का पूर्ण विश्लेषण और उपायों के लिए पंडित जी से परामर्श करें। वीडियो कॉल पर परामर्श उपलब्ध है।' : 'Consult Pandit Ji for complete analysis and remedies of your kundali. Consultation available on video call.'}
                         </div>
                     `;
                     
@@ -2358,7 +2781,7 @@
             }
         }
         
-        // Feature 5: Panchang
+        // Feature 3: Panchang
         function showPanchang() {
             document.getElementById('panchangSection').style.display = 'block';
             document.getElementById('paymentSection').style.display = 'none';
@@ -2502,140 +2925,44 @@
             // In real implementation, show monthly calendar
         }
         
-        // Feature 6: WhatsApp Integration
-        function openWhatsApp(type) {
-            const phoneNumber = '919977892793'; // Pandit ji's number
-            
-            let message = '';
-            const currentLang = localStorage.getItem('selectedLanguage') || 'hi';
-            
-            if (currentLang === 'hi') {
-                switch(type) {
-                    case 'booking':
-                        message = 'नमस्ते, मैं पंडित मुरलीधर जी से पूजा बुक करना चाहता/चाहती हूँ। कृपया मुझे बताएं कि आगे की प्रक्रिया क्या है?';
-                        break;
-                    case 'consultation':
-                        message = 'नमस्ते, मैं पंडित मुरलीधर जी से मुफ्त परामर्श लेना चाहता/चाहती हूँ। कृपया मुझे उपलब्ध समय स्लॉट बताएं।';
-                        break;
-                    case 'phone':
-                        message = 'नमस्ते, मैं पंडित मुरलीधर जी से फोन पर परामर्श लेना चाहता/चाहती हूँ। कृपया मुझे कॉल बैक समय बताएं।';
-                        break;
-                    case 'general':
-                        message = 'नमस्ते, मैं पंडित मुरलीधर जी की सेवाओं के बारे में जानकारी चाहता/चाहती हूँ।';
-                        break;
-                    case 'quick':
-                        message = 'नमस्ते, मुझे पंडित मुरलीधर जी से बात करनी है।';
-                        break;
-                }
-            } else {
-                switch(type) {
-                    case 'booking':
-                        message = 'Hello, I want to book a puja with Pandit Murlidhar Ji. Please tell me what is the further process?';
-                        break;
-                    case 'consultation':
-                        message = 'Hello, I want to take free consultation from Pandit Murlidhar Ji. Please tell me available time slots.';
-                        break;
-                    case 'phone':
-                        message = 'Hello, I want to take phone consultation from Pandit Murlidhar Ji. Please tell me callback time.';
-                        break;
-                    case 'general':
-                        message = 'Hello, I want information about Pandit Murlidhar Ji services.';
-                        break;
-                    case 'quick':
-                        message = 'Hello, I want to talk to Pandit Murlidhar Ji.';
-                        break;
-                }
-            }
-            
-            const encodedMessage = encodeURIComponent(message);
-            const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
-            window.open(whatsappURL, '_blank');
+        // Modal Functions
+        function showModal(title, message) {
+            document.getElementById('modalTitle').textContent = title;
+            document.getElementById('modalMessage').textContent = message;
+            document.getElementById('successModal').style.display = 'flex';
         }
         
-        // Feature 11: Free Consultation
-        function bookFreeConsultation() {
-            const currentLang = localStorage.getItem('selectedLanguage') || 'hi';
-            const consultationModal = `
-                <div class="modal" id="consultationModal">
-                    <div class="modal-content">
-                        <button class="modal-close" onclick="closeModal('consultationModal')">&times;</button>
-                        <div class="modal-icon">
-                            <i class="fas fa-video"></i>
-                        </div>
-                        <h2 class="modal-title">${currentLang === 'hi' ? 'मुफ्त परामर्श बुकिंग' : 'Free Consultation Booking'}</h2>
-                        <p>${currentLang === 'hi' ? 'कृपया नीचे दिए गए विकल्पों में से अपनी पसंद का समय चुनें:' : 'Please choose your preferred time from the options below:'}</p>
-                        
-                        <div style="margin: 30px 0;">
-                            <div class="time-slot" onclick="selectTimeSlot('10:00 AM')" style="padding: 15px; background: var(--dhoop); margin: 10px 0; border-radius: 10px; cursor: pointer;">
-                                10:00 AM - 10:15 AM
-                            </div>
-                            <div class="time-slot" onclick="selectTimeSlot('2:00 PM')" style="padding: 15px; background: var(--dhoop); margin: 10px 0; border-radius: 10px; cursor: pointer;">
-                                2:00 PM - 2:15 PM
-                            </div>
-                            <div class="time-slot" onclick="selectTimeSlot('4:00 PM')" style="padding: 15px; background: var(--dhoop); margin: 10px 0; border-radius: 10px; cursor: pointer;">
-                                4:00 PM - 4:15 PM
-                            </div>
-                        </div>
-                        
-                        <button class="cta-button" onclick="confirmConsultation()">
-                            <i class="fas fa-calendar-check"></i> ${currentLang === 'hi' ? 'कॉन्फर्म करें' : 'Confirm'}
-                        </button>
-                    </div>
-                </div>
-            `;
-            
-            // Add modal to body
-            const modalContainer = document.createElement('div');
-            modalContainer.innerHTML = consultationModal;
-            document.body.appendChild(modalContainer);
-            
-            // Show modal
-            document.getElementById('consultationModal').style.display = 'flex';
-        }
-        
-        function selectTimeSlot(time) {
-            // Remove previous selection
-            document.querySelectorAll('.time-slot').forEach(slot => {
-                slot.style.border = 'none';
-                slot.style.backgroundColor = 'var(--dhoop)';
-            });
-            
-            // Highlight selected slot
-            event.target.style.border = '3px solid var(--hara)';
-            event.target.style.backgroundColor = 'var(--light-green)';
-            
-            // Store selected time
-            localStorage.setItem('selectedTimeSlot', time);
-        }
-        
-        function confirmConsultation() {
-            const selectedTime = localStorage.getItem('selectedTimeSlot');
-            if (!selectedTime) {
-                const currentLang = localStorage.getItem('selectedLanguage') || 'hi';
-                const message = currentLang === 'hi' 
-                    ? 'कृपया एक समय स्लॉट चुनें' 
-                    : 'Please select a time slot';
-                alert(message);
-                return;
-            }
-            
-            const currentLang = localStorage.getItem('selectedLanguage') || 'hi';
-            if (currentLang === 'hi') {
-                alert(`आपकी मुफ्त परामर्श बुकिंग ${selectedTime} के लिए कन्फर्म हो गई है। पंडित जी आपसे संपर्क करेंगे।`);
-            } else {
-                alert(`Your free consultation has been confirmed for ${selectedTime}. Pandit ji will contact you.`);
-            }
-            
-            closeModal('consultationModal');
-        }
-        
-        function closeModal(modalId) {
-            const modal = document.getElementById(modalId);
-            if (modal) {
+        function closeModal() {
+            // Close all modals
+            document.querySelectorAll('.modal').forEach(modal => {
                 modal.style.display = 'none';
-                modal.remove();
-            }
+                if (modal.id !== 'successModal' && modal.id !== 'videoCallModal') {
+                    modal.remove();
+                }
+            });
         }
+        
+        // Close modal when clicking outside
+        window.addEventListener('click', function(e) {
+            if (e.target.classList.contains('modal')) {
+                closeModal();
+            }
+        });
+        
+        // Contact form submission (old functionality)
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Show success message
+            const currentLang = localStorage.getItem('selectedLanguage') || 'hi';
+            showModal(
+                currentLang === 'hi' ? 'संदेश भेजा गया!' : 'Message Sent!',
+                currentLang === 'hi' ? 'आपका संदेश सफलतापूर्वक भेज दिया गया है। पंडित जी आपसे शीघ्र ही संपर्क करेंगे।' : 'Your message has been sent successfully. Pandit Ji will contact you soon.'
+            );
+            
+            // Reset form
+            this.reset();
+        });
         
         // Smooth scrolling for navigation links
         document.querySelectorAll('nav a').forEach(anchor => {
